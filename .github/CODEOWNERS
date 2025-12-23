@@ -1,0 +1,10 @@
+# Default owners for everything
+* @liege-nicker
+
+# Go code (adjust paths if your repo uses different directories)
+cmd/** @liege-nicker
+internal/** @liege-nicker
+pkg/** @liege-nicker
+
+# Scripts and tooling
+scripts/** @liege-nicker
